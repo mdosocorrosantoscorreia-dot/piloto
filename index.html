@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Peças Piloto | Motor, Suspensão, Câmbio e Freios</title>
+  <meta
+    name="description"
+    content="Auto Peças Piloto — Especialista em peças automotivas para motor, suspensão, câmbio e freios. Conferência técnica por placa ou chassi, entrega expressa para oficinas e atendimento no balcão."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Auto Peças Piloto | Motor, Suspensão, Câmbio e Freios" />
+  <meta
+    property="og:description"
+    content="Peças automotivas originais e 1ª linha para motor, suspensão, câmbio e freios. Conferência por placa/chassi, entrega expressa e atendimento Rede ANCORA. Tel: 3602-6600."
+  />
+  <meta property="og:image" content="/assets/logo-piloto-completa.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" href="assets/logo-piloto-completa.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Seg–Sex: 08h às 18h | Sáb: 08h às 15h
+        </span>
+        <span class="topbar-divider">|</span>
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11"/><path d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          Entrega Expressa via Motoboy para Oficinas e Clientes
+        </span>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-badge">Conferência por Placa / Chassi</span>
+        <a href="#contato" class="topbar-link" data-config-phone-link>
+          <span data-config-phone>3602-6600</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Auto Peças Piloto - Rede ANCORA - Início">
+        <img src="assets/logo-piloto-horizontal.png" alt="Auto Peças Piloto" class="brand-logo-img" />
+        <span class="brand-sep" aria-hidden="true"></span>
+        <img src="assets/logo-rede-ancora.png" alt="Rede ANCORA" class="brand-ancora-img" title="Loja Associada Rede ANCORA" />
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#como-funciona" class="nav-link">Consulta Chassi</a>
+        <a href="#oficinas" class="nav-link">Para Oficinas</a>
+        <a href="#preventiva" class="nav-link">Guia Técnico</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-quote-cart" id="openQuoteDrawer" aria-label="Abrir lista de orçamento">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6"/><path d="M9 16h4"/></svg>
+          <span class="cart-label">Orçamento</span>
+          <span class="cart-count" id="quoteCountBadge">0</span>
+        </button>
+
+        <a href="#contato" class="btn btn-primary btn-sm header-cta" id="headerWhatsAppBtn">
+          Cotar Agora
+        </a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="assets/hero-autopecas.jpg" alt="Componentes automotivos de precisão para motor, suspensão, câmbio e freios" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-eyebrow">
+              <span class="pulse-dot"></span>
+              LINHA LEVE NACIONAL E IMPORTADA • REDE ANCORA • PRONTA ENTREGA
+            </div>
+
+            <h1 class="hero-title">
+              PEÇAS DE PRECISÃO PARA <span>MOTOR, SUSPENSÃO, CÂMBIO E FREIOS.</span>
+            </h1>
+
+            <p class="hero-desc">
+              Na <strong>Auto Peças Piloto</strong>, cada peça é conferida pelo catálogo técnico oficial usando a <strong>placa ou número do chassi</strong> do veículo. Menos retorno, carro fora do elevador mais rápido e garantia real de fábrica.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#catalogo" class="btn btn-primary btn-lg">
+                Explorar Catálogo de Peças
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#oficinas" class="btn btn-outline btn-lg">
+                Atendimento para Oficinas
+              </a>
+            </div>
+
+            <div class="hero-trust-grid">
+              <div class="trust-item">
+                <strong>+15.000</strong>
+                <span>Itens entre originais e 1ª linha</span>
+              </div>
+              <div class="trust-item">
+                <strong>100% Chassi</strong>
+                <span>Aplicação validada antes do envio</span>
+              </div>
+              <div class="trust-item">
+                <strong>Motoboy</strong>
+                <span>Saída expressa para oficinas</span>
+              </div>
+              <div class="trust-item">
+                <strong>NF-e &amp; Garantia</strong>
+                <span>Procedência certificada INMETRO</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Search / Vehicle Finder Card -->
+          <div class="hero-finder-card">
+            <div class="finder-header">
+              <span class="finder-tag">CONSULTA RÁPIDA NO BALCÃO</span>
+              <h2>Encontre a peça certa para o seu carro</h2>
+              <p>Filtre no catálogo ou envie os dados direto para um especialista.</p>
+            </div>
+
+            <form id="heroQuickFinder" class="finder-form">
+              <div class="form-row">
+                <label for="finderSystem">Sistema Automotivo</label>
+                <select id="finderSystem" name="system">
+                  <option value="all">Todos os Sistemas</option>
+                  <option value="motor">Motor &amp; Retífica</option>
+                  <option value="suspensao">Suspensão &amp; Direção</option>
+                  <option value="cambio">Câmbio &amp; Transmissão</option>
+                  <option value="freios">Sistema de Freios</option>
+                </select>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-row">
+                  <label for="finderMake">Montadora</label>
+                  <select id="finderMake" name="make">
+                    <option value="">Selecione...</option>
+                    <option value="Volkswagen">Volkswagen</option>
+                    <option value="Chevrolet">Chevrolet</option>
+                    <option value="Fiat">Fiat</option>
+                    <option value="Ford">Ford</option>
+                    <option value="Toyota">Toyota</option>
+                    <option value="Honda">Honda</option>
+                    <option value="Hyundai">Hyundai</option>
+                    <option value="Renault">Renault</option>
+                    <option value="Jeep">Jeep</option>
+                    <option value="Nissan">Nissan</option>
+                    <option value="Peugeot / Citroën">Peugeot / Citroën</option>
+                    <option value="Outra">Outra Montadora</option>
+                  </select>
+                </div>
+
+                <div class="form-row">
+                  <label for="finderPlate">Placa ou Chassi <span class="opt">(opcional)</span></label>
+                  <input type="text" id="finderPlate" name="plate" placeholder="ABC1D23 ou 9BW..." maxlength="17" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="finderPart">Modelo do carro / Peça desejada</label>
+                <input type="text" id="finderPart" name="part" placeholder="Ex: Onix 1.0 2020 - Kit embreagem ou pastilha" />
+              </div>
+
+              <div class="finder-buttons">
+                <button type="submit" class="btn btn-primary btn-full">
+                  Buscar no Catálogo
+                </button>
+                <button type="button" id="finderWhatsAppBtn" class="btn btn-whatsapp btn-full">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.03L2 22l5.08-1.33c1.48.81 3.16 1.24 4.95 1.24 5.53 0 10.03-4.5 10.03-10.03C22.06 6.5 17.56 2 12.03 2zm5.84 14.21c-.25.7-1.45 1.34-2.01 1.42-.51.08-1.17.11-1.88-.12-.43-.14-.99-.33-1.71-.64-3.01-1.3-4.97-4.33-5.12-4.53-.15-.2-1.22-1.63-1.22-3.11 0-1.48.77-2.21 1.05-2.51.28-.3.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.15 1.37 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/></svg>
+                  Cotar Direto no WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Specialties Section -->
+    <section class="section section-light" id="especialidades">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">NOSSAS 4 LINHAS PRINCIPAIS</span>
+          <h2 class="section-title">Cobertura Completa nos Sistemas Vitais do Veículo</h2>
+          <p class="section-subtitle">
+            Trabalhamos com estoque focado nas partes de maior exigência mecânica: do conjunto interno do motor até a última pastilha de freio.
+          </p>
+        </div>
+
+        <div class="specialties-grid">
+          <!-- 1. Motor -->
+          <article class="specialty-card">
+            <div class="specialty-media">
+              <img src="assets/cat-motor.jpg" alt="Peças de motor: pistões, correia dentada, juntas e velas" loading="lazy" />
+              <span class="specialty-num">01 / MOTOR &amp; RETÍFICA</span>
+            </div>
+            <div class="specialty-body">
+              <h3>Motor, Sincronismo e Injeção</h3>
+              <p>
+                Componentes de alta precisão térmica e mecânica para manutenção preventiva, revisão de cabeçote e retífica completa de motores aspirados, flex e turbo.
+              </p>
+              <ul class="parts-checklist">
+                <li>Kits de correia dentada, tensores e corrente de comando</li>
+                <li>Jogos de juntas (aço MLS / fibra), retentores e vedadores</li>
+                <li>Pistões, anéis de segmento, bronzinas de biela e mancal</li>
+                <li>Bombas d'água, válvulas termostáticas e bombas de óleo</li>
+                <li>Bobinas, velas iridium/platina, cabos e sensores (MAP, rotação, fase)</li>
+                <li>Filtros (óleo, ar, combustível) e lubrificantes homologados</li>
+              </ul>
+              <div class="specialty-footer">
+                <div class="brands-mini">Marcas: Mahle, Metal Leve, Sabó, Gates, Bosch, NGK</div>
+                <button type="button" class="btn btn-dark btn-sm filter-jump-btn" data-filter="motor">
+                  Ver peças de Motor →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Suspensão -->
+          <article class="specialty-card">
+            <div class="specialty-media">
+              <img src="assets/cat-suspensao.jpg" alt="Peças de suspensão: amortecedores, molas, bandejas e pivôs" loading="lazy" />
+              <span class="specialty-num">02 / SUSPENSÃO &amp; DIREÇÃO</span>
+            </div>
+            <div class="specialty-body">
+              <h3>Suspensão, Estabilidade e Direção</h3>
+              <p>
+                Peças projetadas para aguentar o piso brasileiro mantendo alinhamento, conforto, estabilidade em curvas e segurança na frenagem.
+              </p>
+              <ul class="parts-checklist">
+                <li>Amortecedores pressurizados (turbogás) e convencionais</li>
+                <li>Molas helicoidais originais e reforçadas (GNV / utilitários)</li>
+                <li>Kits de batente, coifa e coxim com rolamento superior</li>
+                <li>Bandejas, braços oscilantes, pivôs e buchas de suspensão</li>
+                <li>Bieletas da barra estabilizadora, terminais e barras axiais</li>
+                <li>Cubos de roda, rolamentos c/ leitor ABS e caixas de direção</li>
+              </ul>
+              <div class="specialty-footer">
+                <div class="brands-mini">Marcas: Cofap, Monroe, Nakata, TRW, Axios, SKF</div>
+                <button type="button" class="btn btn-dark btn-sm filter-jump-btn" data-filter="suspensao">
+                  Ver peças de Suspensão →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Câmbio -->
+          <article class="specialty-card">
+            <div class="specialty-media">
+              <img src="assets/cat-cambio.jpg" alt="Peças de câmbio: kit de embreagem, homocinética e engrenagens" loading="lazy" />
+              <span class="specialty-num">03 / CÂMBIO &amp; TRANSMISSÃO</span>
+            </div>
+            <div class="specialty-body">
+              <h3>Embreagem, Câmbio e Semi-Eixo</h3>
+              <p>
+                Soluções para transmissão manual, automatizada e automática. Transmissão de torque suave, sem trepidações, trancos ou vazamentos.
+              </p>
+              <ul class="parts-checklist">
+                <li>Kits de embreagem completos (platô, disco e rolamento/atuador)</li>
+                <li>Volantes do motor bimassa e cilindros mestre/auxiliar</li>
+                <li>Juntas homocinéticas (lado roda e câmbio / trizetas)</li>
+                <li>Semi-eixos completos, coifas e graxas de bissulfeto</li>
+                <li>Cabos de seleção/engate de marchas e kits trambulador</li>
+                <li>Retentores de transmissão e fluidos ATF / CVT / MTF</li>
+              </ul>
+              <div class="specialty-footer">
+                <div class="brands-mini">Marcas: LUK, Sachs, Valeo, Spicer, Nakata, Mobil</div>
+                <button type="button" class="btn btn-dark btn-sm filter-jump-btn" data-filter="cambio">
+                  Ver peças de Câmbio →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Freios -->
+          <article class="specialty-card">
+            <div class="specialty-media">
+              <img src="assets/cat-freios.jpg" alt="Peças de freio: disco ventilado, pastilhas de cerâmica e pinça" loading="lazy" />
+              <span class="specialty-num">04 / SISTEMA DE FREIOS</span>
+            </div>
+            <div class="specialty-body">
+              <h3>Frenagem de Segurança e ABS</h3>
+              <p>
+                Item de segurança nº 1 do automóvel. Trabalhamos somente com linhas certificadas de alto coeficiente de atrito, zero ruído e resistência à fadiga térmica.
+              </p>
+              <ul class="parts-checklist">
+                <li>Discos de freio ventilados, sólidos e alto carbono (Carbon+)</li>
+                <li>Pastilhas de freio de cerâmica e semimetálicas anti-ruído</li>
+                <li>Tambores, sapatas de freio e cilindros de roda traseiros</li>
+                <li>Cilindros mestres duplos, servo-freios e reparos de pinça</li>
+                <li>Flexíveis de freio, cabos de freio de mão e sensores ABS</li>
+                <li>Fluidos sintéticos DOT 3, DOT 4 e DOT 4 LV (para ABS/ESP)</li>
+              </ul>
+              <div class="specialty-footer">
+                <div class="brands-mini">Marcas: Fremax, Fras-le, TRW, Bosch, ATE, Controil</div>
+                <button type="button" class="btn btn-dark btn-sm filter-jump-btn" data-filter="freios">
+                  Ver peças de Freios →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Catalog & Quote Builder -->
+    <section class="section section-dark" id="catalogo">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-eyebrow">CATÁLOGO INTERATIVO DE REFERÊNCIA</span>
+            <h2 class="section-title">Monte Sua Lista de Cotação</h2>
+            <p class="section-subtitle">
+              Adicione as peças que você precisa ou filtre pelo modelo do carro e envie a lista pronta para nosso balcão técnico confirmar aplicação e valor.
+            </p>
+          </div>
+          <div class="catalog-counter-pill">
+            Exibindo <strong id="catalogVisibleCount">20</strong> de <strong id="catalogTotalCount">20</strong> itens principais
+          </div>
+        </div>
+
+        <!-- Catalog Controls -->
+        <div class="catalog-controls">
+          <div class="catalog-tabs" role="tablist" aria-label="Filtrar peças por sistema">
+            <button type="button" class="cat-tab active" data-category="all">Todos os Sistemas</button>
+            <button type="button" class="cat-tab" data-category="motor">Motor</button>
+            <button type="button" class="cat-tab" data-category="suspensao">Suspensão</button>
+            <button type="button" class="cat-tab" data-category="cambio">Câmbio</button>
+            <button type="button" class="cat-tab" data-category="freios">Freios</button>
+          </div>
+
+          <div class="catalog-search-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input
+              type="search"
+              id="catalogSearchInput"
+              placeholder="Buscar por peça, carro ou marca (ex: Onix, Gol, Bosch, amortecedor...)"
+              aria-label="Buscar peças no catálogo"
+            />
+            <button type="button" id="clearCatalogFilters" class="clear-search-btn" hidden>Limpar</button>
+          </div>
+        </div>
+
+        <!-- Catalog Grid (rendered dynamically by script.js) -->
+        <div class="catalog-grid" id="catalogGrid"></div>
+
+        <!-- Empty state -->
+        <div class="catalog-empty" id="catalogEmpty" hidden>
+          <h3>Não encontrou exatamente essa peça na vitrine rápida?</h3>
+          <p>Nosso estoque físico e rede de distribuidores contam com mais de 15.000 códigos ativos. Envie o nome da peça + placa ou chassi pelo WhatsApp que consultamos em segundos.</p>
+          <button type="button" class="btn btn-primary" id="emptyStateWhatsAppBtn">Consultar Peça Específica no WhatsApp</button>
+        </div>
+
+        <!-- Not listed note -->
+        <div class="catalog-bottom-banner">
+          <div>
+            <strong>Não achou o código específico do seu veículo?</strong>
+            <span>Esta é apenas uma amostra das linhas de maior giro. Trabalhamos sob consulta imediata por Chassi para nacionais e importados.</span>
+          </div>
+          <a href="#contato" class="btn btn-outline-light btn-sm">Solicitar Cotação Personalizada</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works (Chassi Verification Process) -->
+    <section class="section section-light" id="como-funciona">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">PROCESSO ZERO ERRO</span>
+          <h2 class="section-title">Como Garantimos a Peça Exata na Primeira Entrega</h2>
+          <p class="section-subtitle">
+            Um mesmo modelo de carro muda diâmetro de disco, estria de homocinética ou modelo de tensor no meio do ano. Por isso não trabalhamos no "achismo".
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Envie a Peça + Placa ou Chassi</h3>
+            <p>
+              Você ou seu mecânico nos envia a lista de peças junto com a placa ou os 17 dígitos do chassi (ou foto do documento/peça antiga) via WhatsApp ou balcão.
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Cruzamento Técnico Oficial</h3>
+            <p>
+              Nossos balconistas consultam o catálogo eletrônico original da montadora e cruzam códigos OEM com opções originais e primeira linha (Cofap, Bosch, LUK, Fremax).
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Separação e Entrega Ágil</h3>
+            <p>
+              Aprovado o orçamento, separamos na hora com Nota Fiscal e garantia. Você retira no balcão expresso ou recebe via motoboy diretamente na oficina ou residência.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B2B Mechanics / Oficinas Parceiras -->
+    <section class="section section-b2b" id="oficinas">
+      <div class="container">
+        <div class="b2b-grid">
+          <div class="b2b-content">
+            <span class="section-eyebrow">PARCERIA PILOTO OFICINAS (B2B)</span>
+            <h2 class="section-title">Seu Carro no Elevador Não Pode Esperar Peça Errada</h2>
+            <p class="b2b-lead">
+              Sabemos que cada hora de elevador parado custa dinheiro para a oficina. Criamos uma operação dedicada para mecânicos, centros automotivos e frotistas.
+            </p>
+
+            <div class="b2b-features">
+              <div class="b2b-feat">
+                <div class="b2b-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <div>
+                  <h4>Prioridade na Rota de Motoboy</h4>
+                  <p>Despacho expresso para sua oficina com confirmação de saída e previsão real de chegada.</p>
+                </div>
+              </div>
+
+              <div class="b2b-feat">
+                <div class="b2b-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div>
+                  <h4>Tabela Diferenciada e Faturamento</h4>
+                  <p>Condições especiais para CNPJ cadastrado, combos de revisão (kit correia + bomba + filtro) e boleto após análise.</p>
+                </div>
+              </div>
+
+              <div class="b2b-feat">
+                <div class="b2b-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <div>
+                  <h4>Balcão Técnico que Fala Sua Língua</h4>
+                  <p>Atendimento por profissionais que conhecem medidas de bronzina (STD / 0,25 / 0,50), número de estrias e diâmetro de disco.</p>
+                </div>
+              </div>
+
+              <div class="b2b-feat">
+                <div class="b2b-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h4>Troca e Garantia Sem Burocracia</h4>
+                  <p>Suporte ágil caso o cliente decida não fazer o serviço ou seja necessário acionar garantia de fabricante.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="b2b-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="b2bPartnerBtn">
+                Cadastrar Minha Oficina no WhatsApp
+              </button>
+              <a href="#contato" class="btn btn-outline btn-lg">Falar com Balcão Comercial</a>
+            </div>
+          </div>
+
+          <div class="b2b-panel">
+            <div class="b2b-panel-header">
+              <span class="panel-dot"></span>
+              <span>CONDIÇÕES EXCLUSIVAS PARA PARCEIROS</span>
+            </div>
+            <ul class="b2b-checklist">
+              <li><span>Desconto Tabela Oficina</span><strong>Condições especiais</strong></li>
+              <li><span>Conferência por Chassi / Foto</span><strong>Incluso em 100% dos pedidos</strong></li>
+              <li><span>Emissão de NF-e e Garantia</span><strong>Direto no CNPJ ou CPF</strong></li>
+              <li><span>Canal Direto de Balcão</span><strong>Atendimento prioritário</strong></li>
+              <li><span>Pedidos Recorrentes / Revisão</span><strong>Separação pré-agendada</strong></li>
+            </ul>
+            <div class="b2b-quote-box">
+              “Quando o carro entra no elevador às 9h da manhã, ter uma auto peças que acerta a medida da homocinética e entrega rápido faz toda a diferença no faturamento do dia.”
+              <span>— Mecânica Parceira Auto Peças Piloto</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preventive Technical Guide -->
+    <section class="section section-light" id="preventiva">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">ORIENTAÇÃO TÉCNICA PILOTO</span>
+          <h2 class="section-title">Sinais de Desgaste &amp; Manutenção Preventiva</h2>
+          <p class="section-subtitle">
+            Trocar a peça na hora certa evita quebras maiores (como empenar cabeçote ou perder eficiência de frenagem). Confira os principais alertas por sistema.
+          </p>
+        </div>
+
+        <div class="guide-tabs" role="tablist" aria-label="Guia técnico por sistema">
+          <button type="button" class="guide-tab active" data-guide="motor">Motor &amp; Correias</button>
+          <button type="button" class="guide-tab" data-guide="suspensao">Suspensão &amp; Direção</button>
+          <button type="button" class="guide-tab" data-guide="cambio">Câmbio &amp; Embreagem</button>
+          <button type="button" class="guide-tab" data-guide="freios">Sistema de Freios</button>
+        </div>
+
+        <div class="guide-panel" id="guidePanel">
+          <!-- Populated dynamically / default Motor visible -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands & Automakers -->
+    <section class="section section-steel" id="marcas">
+      <div class="container">
+        <div class="brands-layout">
+          <div>
+            <span class="section-eyebrow">QUALIDADE HOMOLOGADA</span>
+            <h2 class="section-title">Marcas Originais e Primeira Linha</h2>
+            <p class="section-subtitle">
+              Não arriscamos a segurança do seu veículo com peças sem procedência. Trabalhamos com os mesmos fabricantes que fornecem para as linhas de montagem.
+            </p>
+            <div class="brand-pills">
+              <span class="brand-pill">BOSCH</span>
+              <span class="brand-pill">COFAP</span>
+              <span class="brand-pill">NAKATA</span>
+              <span class="brand-pill">LUK</span>
+              <span class="brand-pill">SACHS</span>
+              <span class="brand-pill">VALEO</span>
+              <span class="brand-pill">MAHLE / METAL LEVE</span>
+              <span class="brand-pill">SABÓ</span>
+              <span class="brand-pill">GATES</span>
+              <span class="brand-pill">DAYCO</span>
+              <span class="brand-pill">FREMAX</span>
+              <span class="brand-pill">FRAS-LE</span>
+              <span class="brand-pill">TRW</span>
+              <span class="brand-pill">SKF</span>
+              <span class="brand-pill">NGK</span>
+              <span class="brand-pill">MONROE</span>
+              <span class="brand-pill">SPICER</span>
+              <span class="brand-pill">MOBIL</span>
+            </div>
+          </div>
+
+          <div class="automakers-box">
+            <h3>Montadoras Atendidas (Linha Leve &amp; Utilitários)</h3>
+            <p>Estoque e pedido imediato para veículos nacionais e importados:</p>
+            <div class="automakers-grid">
+              <span>Volkswagen</span>
+              <span>Chevrolet</span>
+              <span>Fiat</span>
+              <span>Ford</span>
+              <span>Toyota</span>
+              <span>Honda</span>
+              <span>Hyundai</span>
+              <span>Renault</span>
+              <span>Jeep</span>
+              <span>Nissan</span>
+              <span>Peugeot</span>
+              <span>Citroën</span>
+              <span>Mitsubishi</span>
+              <span>Kia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-light" id="depoimentos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">QUEM COMPRA RECOMENDA</span>
+          <h2 class="section-title">Confiança Construída no Balcão e na Oficina</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>
+              “Compro toda semana para a oficina. O que mais resolve nossa vida na Auto Peças Piloto é que eles conferem pelo chassi antes de mandar o motoboy. Não perdemos tempo com disco de medida errada.”
+            </p>
+            <div class="testimonial-author">
+              <strong>Ricardo Almeida</strong>
+              <span>Proprietário • Oficina Mecânica Almeida</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>
+              “Precisei trocar o kit de embreagem e os dois amortecedores dianteiros do meu Onix. Me passaram opção original LUK e Cofap com preço justo e entregaram tudo no mesmo dia para o meu mecânico.”
+            </p>
+            <div class="testimonial-author">
+              <strong>Fernanda Costa</strong>
+              <span>Cliente Particular • Chevrolet Onix</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>
+              “Atendimento técnico de verdade. Sabem a diferença de junta, retentor e aplicação de fluido ATF para câmbio automático. Nota fiscal e garantia certinha em todas as compras.”
+            </p>
+            <div class="testimonial-author">
+              <strong>Marcos Vinícius</strong>
+              <span>Chefe de Oficina • Centro Automotivo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-dark" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">TIRE SUAS DÚVIDAS</span>
+          <h2 class="section-title">Perguntas Frequentes</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item active">
+            <button type="button" class="faq-question" aria-expanded="true">
+              Como vocês garantem que a peça vai servir no meu carro sem erro?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Solicitamos a placa ou o número completo do chassi (17 dígitos, presente no documento CRLV). Com ele, acessamos o catálogo eletrônico da montadora para confirmar código OEM, versão do motor, presença de ABS e ano/modelo exato antes de separar a peça.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              Vocês trabalham com peças originais ou paralelas?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Trabalhamos exclusivamente com peças originais (genuínas/OEM) e fabricantes de primeira linha homologados pelas montadoras (como Bosch, Cofap, Nakata, LUK, Sachs, Mahle, Sabó, Fremax, Fras-le e TRW). Não trabalhamos com peças recondicionadas ou de baixa qualidade em itens de segurança.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              Como funciona a entrega e quanto tempo demora?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Para itens em estoque na loja, oferecemos retirada imediata no balcão ou envio expresso via motoboy no mesmo dia (com prioridade para oficinas mecânicas). Para peças sob encomenda especial, informamos o prazo exato já no orçamento.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              Todas as peças têm garantia e Nota Fiscal?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim! 100% das vendas são acompanhadas de Nota Fiscal (CPF ou CNPJ) e contam com garantia legal e de fábrica conforme cada fabricante (de 3 meses a 24 meses dependendo da linha, respeitando a aplicação e instalação correta).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              Oficinas e mecânicos têm preço diferenciado?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim. Oficinas cadastradas têm acesso à tabela comercial diferenciada, atendimento prioritário no WhatsApp e rota rápida de entrega para não deixar veículo parado no elevador.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              Quais formas de pagamento são aceitas?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Aceitamos Pix, dinheiro, cartão de débito e cartão de crédito com parcelamento facilitado. Para oficinas parceiras com cadastro aprovado, também disponibilizamos condições especiais de faturamento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Direct Quote Form -->
+    <section class="section section-light" id="contato">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-eyebrow">FALE COM NOSSO BALCÃO TÉCNICO</span>
+            <h2 class="section-title">Solicite Seu Orçamento Agora</h2>
+            <p class="contact-lead">
+              Precisa de uma peça de motor, suspensão, câmbio ou freios? Envie os dados do veículo ao lado ou chame direto no WhatsApp. Respondemos rápido com disponibilidade e valores.
+            </p>
+
+            <div class="contact-brand-banner">
+              <img src="assets/logo-piloto-completa.jpg" alt="Logomarca oficial Auto Peças Piloto Rede ANCORA" class="contact-logo-square" />
+              <div>
+                <strong>Auto Peças Piloto</strong>
+                <span>Loja Associada Rede ANCORA • Motor, Suspensão, Câmbio e Freios</span>
+              </div>
+            </div>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <strong>Telefone / WhatsApp Balcão</strong>
+                <span data-config-phone>3602-6600</span>
+                <small>Atendimento ágil com envio de foto e confirmação por chassi</small>
+              </div>
+              <div class="contact-card">
+                <strong>Horário de Funcionamento</strong>
+                <span>Segunda a Sexta: 08h00 às 18h00</span>
+                <small>Sábado: 08h00 às 15h00</small>
+              </div>
+              <div class="contact-card">
+                <strong>Endereço da Loja</strong>
+                <span data-config-address>Av. Automotiva, 1450 — Distrito Industrial</span>
+                <small>Estacionamento fácil para retirada rápida no balcão</small>
+              </div>
+              <div class="contact-card">
+                <strong>Formas de Pagamento</strong>
+                <span>Pix, Débito e Crédito até 12x</span>
+                <small>Emissão de NF-e • Condições especiais para CNPJ/Oficinas</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h3>Formulário de Cotação Rápida</h3>
+            <p>Preencha os campos abaixo para gerar sua solicitação estruturada direto para nosso WhatsApp.</p>
+
+            <form id="contactQuoteForm" class="quote-form">
+              <div class="form-row-2">
+                <div class="form-row">
+                  <label for="qName">Seu Nome / Oficina *</label>
+                  <input type="text" id="qName" required placeholder="Ex: João Silva ou Auto Mecânica Silva" />
+                </div>
+                <div class="form-row">
+                  <label for="qPhone">Seu WhatsApp *</label>
+                  <input type="tel" id="qPhone" required placeholder="(11) 90000-0000" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-row">
+                  <label for="qCustomerType">Tipo de Cliente</label>
+                  <select id="qCustomerType">
+                    <option value="Cliente Particular">Cliente Particular (Dono do Carro)</option>
+                    <option value="Oficina / Mecânico">Oficina Mecânica / Auto Center</option>
+                    <option value="Frotista / Empresa">Frotista / Empresa</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="qSystem">Sistema Principal</label>
+                  <select id="qSystem">
+                    <option value="Motor & Retífica">Motor &amp; Retífica</option>
+                    <option value="Suspensão & Direção">Suspensão &amp; Direção</option>
+                    <option value="Câmbio & Transmissão">Câmbio &amp; Transmissão</option>
+                    <option value="Sistema de Freios">Sistema de Freios</option>
+                    <option value="Vários Sistemas / Revisão">Vários Sistemas / Revisão</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-row">
+                  <label for="qVehicle">Veículo / Ano / Motor *</label>
+                  <input type="text" id="qVehicle" required placeholder="Ex: VW Gol G6 1.6 8V 2015" />
+                </div>
+                <div class="form-row">
+                  <label for="qPlate">Placa ou Chassi <span class="opt">(recomendado)</span></label>
+                  <input type="text" id="qPlate" placeholder="Ex: ABC1D23 ou Chassi" maxlength="17" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="qMessage">Peças que você precisa *</label>
+                <textarea id="qMessage" rows="3" required placeholder="Ex: Kit correia dentada com bomba d'água, jogo de pastilhas dianteiras e par de discos ventilados..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full btn-lg">
+                Enviar Orçamento via WhatsApp
+              </button>
+              <p class="form-note">
+                Ao clicar, sua mensagem já vai formatada com todos os dados técnicos para agilizar o atendimento.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand footer-logos">
+          <img src="assets/logo-piloto-horizontal.png" alt="Auto Peças Piloto" class="brand-logo-img footer-logo-img" />
+          <img src="assets/logo-rede-ancora.png" alt="Rede ANCORA" class="brand-ancora-img footer-ancora-img" />
+        </div>
+        <p>
+          Especializada em componentes automotivos para motor, suspensão, câmbio e freios. Atendimento consultivo para motoristas e parceria ágil para oficinas mecânicas.
+        </p>
+      </div>
+
+      <div>
+        <h4>Linhas de Peças</h4>
+        <ul class="footer-links">
+          <li><a href="#catalogo" data-footer-filter="motor">Motor &amp; Retífica</a></li>
+          <li><a href="#catalogo" data-footer-filter="suspensao">Suspensão &amp; Direção</a></li>
+          <li><a href="#catalogo" data-footer-filter="cambio">Câmbio &amp; Transmissão</a></li>
+          <li><a href="#catalogo" data-footer-filter="freios">Sistema de Freios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Navegação</h4>
+        <ul class="footer-links">
+          <li><a href="#como-funciona">Consulta por Chassi</a></li>
+          <li><a href="#oficinas">Programa para Oficinas</a></li>
+          <li><a href="#preventiva">Guia Técnico Preventivo</a></li>
+          <li><a href="#faq">Dúvidas Frequentes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Atendimento</h4>
+        <ul class="footer-links">
+          <li><span data-config-phone>3602-6600</span></li>
+          <li><span data-config-email>contato@autopecaspiloto.com.br</span></li>
+          <li><span data-config-address>Av. Automotiva, 1450 — Distrito Industrial</span></li>
+          <li>Seg–Sex 08h–18h | Sáb 08h–15h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="currentYear">2026</span> Auto Peças Piloto. Todos os direitos reservados.</span>
+        <span>Peças Originais e 1ª Linha com Nota Fiscal e Garantia.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quote Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="quote-drawer" id="quoteDrawer" aria-hidden="true" aria-label="Lista de Orçamento">
+    <div class="drawer-header">
+      <div class="drawer-brand-wrap">
+        <img src="assets/logo-piloto-horizontal.png" alt="Auto Peças Piloto" class="drawer-logo-img" />
+        <h3>Sua Lista de Orçamento</h3>
+      </div>
+      <button type="button" class="drawer-close" id="closeQuoteDrawer" aria-label="Fechar lista de orçamento">✕</button>
+    </div>
+
+    <div class="drawer-body" id="drawerBody">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="drawer-vehicle-inputs">
+        <input type="text" id="drawerVehicleInput" placeholder="Modelo / Ano / Motor (ex: Onix 1.0 2020)" />
+        <input type="text" id="drawerPlateInput" placeholder="Placa ou Chassi (opcional)" maxlength="17" />
+        <select id="drawerDeliveryInput">
+          <option value="Retirar no balcão">Retirar no balcão</option>
+          <option value="Entrega Motoboy (Oficina / Residência)">Entrega Motoboy</option>
+        </select>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" class="btn btn-whatsapp btn-full" id="sendDrawerWhatsApp">
+          Enviar Lista no WhatsApp
+        </button>
+        <button type="button" class="btn btn-outline-dark btn-full btn-sm" id="copyDrawerQuote">
+          Copiar Lista Formatada
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Floating WhatsApp Button -->
+  <button type="button" class="floating-wa" id="floatingWhatsAppBtn" aria-label="Falar com Auto Peças Piloto no WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.03L2 22l5.08-1.33c1.48.81 3.16 1.24 4.95 1.24 5.53 0 10.03-4.5 10.03-10.03C22.06 6.5 17.56 2 12.03 2zm5.84 14.21c-.25.7-1.45 1.34-2.01 1.42-.51.08-1.17.11-1.88-.12-.43-.14-.99-.33-1.71-.64-3.01-1.3-4.97-4.33-5.12-4.53-.15-.2-1.22-1.63-1.22-3.11 0-1.48.77-2.21 1.05-2.51.28-.3.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.15 1.37 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/></svg>
+    <span>Orçamento Rápido</span>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
